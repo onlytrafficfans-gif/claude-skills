@@ -1,0 +1,25 @@
+{
+  "name": "superpowers",
+  "description": "Master powerful Claude Code capabilities: discover and install plugins, configure MCP servers, build custom agents and skills, optimize your workflow, and leverage 354+ production-ready skills across 18 domains.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alireza Rezvani"
+  },
+  "homepage": "https://github.com/alirezarezvani/claude-skills/tree/dev/superpowers",
+  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "skills": ["./"],
+  "keywords": [
+    "plugins",
+    "mcp",
+    "integration",
+    "agents",
+    "skills",
+    "workflow",
+    "configuration",
+    "claude-code",
+    "productivity",
+    "capability-enhancement"
+  ],
+  "category": "productivity"
+}
