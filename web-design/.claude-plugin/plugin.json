@@ -1,0 +1,58 @@
+{
+  "name": "web-design-skills",
+  "description": "6 skills for designing high-quality websites, ported from MIT-licensed GitHub sources and filling the gaps the repo did not already cover. web-design-orchestrator (context: fork) gates a brief on specificity across 6 dimensions, classifies it into 5 lanes, and dependency-orders them so downstream work is not rebuilt. aesthetic-direction commits a surface to one of eight aesthetic anchors (Swiss / Industrial / Brutalist / Aurora Maximalism / Chaotic Maximalism / Retro-Futuristic / Organic / Lo-Fi), each locking palette, typography, structure and texture to exact CSS token values, and lints for the 9 patterns that make pages read as machine-default. design-tokens enforces DTCG three-tier architecture (primitive/semantic/component) with alias-direction validation, cycle detection, a WCAG 2.2 contrast gate, and a hardcode budget for CI. component-spec generates the eight-state contract (default/hover/focus/active/disabled/loading/selected/error) with WAI-ARIA data for 15 patterns and a 13-check static auditor. web-motion supplies a motion token scale in 3 profiles, an intent-driven planner across 9 intents, and a jank + vestibular-safety auditor. core-web-vitals rates LCP/INP/CLS at p75, converts an LCP target into per-asset-class KB budgets (JS charged at 3x for parse/compile/execute), and audits markup for the causes. 17 stdlib-only Python tools, all with --help / --sample / --json; 18 reference docs citing 5-7 authoritative sources each.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alireza Rezvani",
+    "url": "https://alirezarezvani.com"
+  },
+  "homepage": "https://github.com/alirezarezvani/claude-skills/tree/main/web-design",
+  "repository": "https://github.com/alirezarezvani/claude-skills",
+  "license": "MIT",
+  "skills": [
+    "./skills/web-design-orchestrator",
+    "./skills/aesthetic-direction",
+    "./skills/design-tokens",
+    "./skills/component-spec",
+    "./skills/web-motion",
+    "./skills/core-web-vitals"
+  ],
+  "attribution": {
+    "sources": [
+      {
+        "upstream": "Ilm-Alan/frontend-design",
+        "url": "https://github.com/Ilm-Alan/frontend-design",
+        "license": "MIT",
+        "ported_into": "aesthetic-direction",
+        "note": "Eight aesthetic anchors and the content-discipline rules."
+      },
+      {
+        "upstream": "plugin87/ux-ui-agent-skills",
+        "url": "https://github.com/plugin87/ux-ui-agent-skills",
+        "license": "MIT",
+        "ported_into": "design-tokens, component-spec",
+        "note": "DTCG three-tier token architecture, the eight-state component contract, and contrast/hardcode gating as CI."
+      },
+      {
+        "upstream": "freshtechbro/claudedesignskills",
+        "url": "https://github.com/freshtechbro/claudedesignskills",
+        "license": "MIT",
+        "ported_into": "web-motion",
+        "note": "Web motion library landscape and scroll-driven interaction patterns."
+      }
+    ],
+    "not_ported": [
+      {
+        "upstream": "mgifford/accessibility-skills",
+        "url": "https://github.com/mgifford/accessibility-skills",
+        "license": "AGPL-3.0",
+        "reason": "AGPL-3.0 is incompatible with this repository's MIT licence. Recommended as a standalone install; engineering-team/a11y-audit already covers WCAG 2.2 auditing under MIT."
+      }
+    ]
+  },
+  "source": {
+    "spec": "Curated port of the best MIT-licensed web-design skills published on GitHub, plus the standards they draw on (WCAG 2.2, WAI-ARIA APG, DTCG, Core Web Vitals).",
+    "build_pattern": "Path B (direct conversion). Orchestrator uses context: fork. Every SKILL.md ships a Forcing-question library per Matt Pocock grill-with-docs discipline. Hybrid voice pattern: upstream principles preserved, wrapper adds validators + references + cs-* agents + /cs:* commands + attribution in every file.",
+    "distinct_from": "marketing/landing generates a finished single-file landing page; product-team/ui-design-system covers token generation and dev handoff; engineering-team/a11y-audit remediates shipped WCAG violations; engineering-team/senior-frontend covers React/Next implementation; product-team/apple-hig-expert covers native Apple platforms; markdown-html/design-system is onboarding for the markdown converters. This domain is the web design decision layer that precedes and constrains all of them."
+  }
+}
